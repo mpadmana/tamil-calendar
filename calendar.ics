@@ -4916,4 +4916,11 @@ DTEND;VALUE=DATE:20271204
 SUMMARY:கார்த்திகை 18\, ப்லவங்க வருடம்
 DESCRIPTION:தமிழ் சூரிய நாட்காட்டி - மாதம்: கார்த்திகை\, தேதி: 18\, வருடம்: ப்லவங்க வருடம்
 END:VEVENT
+BEGIN:VEVENT
+UID:20271204-tamil-date@yourgithub
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:கார்த்திகை 19\, ப்லவங்க வருடம்
+DESCRIPTION:தமிழ் சூரிய நாட்காட்டி - மாதம்: கார்த்திகை\, தேதி: 19\, வருடம்: ப்லவங்க வருடம்
+END:VEVENT
 END:VCALENDAR
