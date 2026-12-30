@@ -5091,4 +5091,11 @@ DTEND;VALUE=DATE:20271229
 SUMMARY:மார்கழி 13\, ப்லவங்க வருடம்
 DESCRIPTION:தமிழ் சூரிய நாட்காட்டி - மாதம்: மார்கழி\, தேதி: 13\, வருடம்: ப்லவங்க வருடம்
 END:VEVENT
+BEGIN:VEVENT
+UID:20271229-tamil-date@yourgithub
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:மார்கழி 14\, ப்லவங்க வருடம்
+DESCRIPTION:தமிழ் சூரிய நாட்காட்டி - மாதம்: மார்கழி\, தேதி: 14\, வருடம்: ப்லவங்க வருடம்
+END:VEVENT
 END:VCALENDAR
